@@ -21,3 +21,5 @@ Tests: `PYTHONPATH=. pytest tests/direct/ -v` — 14 direct-mode tests.
 Lint: `genvm-lint check contracts/prediction_pot.py` — passed, 10 methods.
 
 Author: Malaka (District-X), Dec 2026. Network: GenLayer Studio (61999).
+
+Deployment (Studio 61999): contract 0x051a6cEb6A133cd81C61Ab9DF36b18be4010F207, tx 0xe41b296c5c04407b0da18575dd4976638653193baead0271fb7b2088163c866a, ACCEPTED 15 Dec 2026, deployed by author wallet via CLI --wallet browser; deployed code verified byte-identical to this repo.
